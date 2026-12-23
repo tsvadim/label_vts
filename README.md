@@ -24,6 +24,19 @@ This page is the place to download the program and to report problems.
 - **Export** to PDF, PNG, JPG, TIFF and BMP.
 - **Command line:** `--print` and `--export-pdf` for printing and PDF export without opening the window.
 
+## AI agents over MCP
+
+Label VTs has no AI of its own. An external AI agent that supports MCP (Claude Desktop, Claude Code, Cursor and
+others) can connect to the running program and work in the open window. You see every change and can undo it with
+Ctrl+Z. For example: "Make price tags from prices.xlsx, 58 × 40 mm, with the name, the price and an EAN-13 barcode."
+
+- **To turn it on:** open *File ▸ MCP connection...* and paste the text from that window into the settings of your
+  agent. The connection is off at first.
+- **Files:** the agent sees the open document. It opens and saves files only in the folders you allow, at first
+  `Label VTs` in your documents.
+- **Printing** is a separate permission, also off at first.
+- **Privacy:** what the agent reads goes to the AI service you use.
+
 ## Download
 
 **[Download the latest version](https://github.com/tsvadim/label_vts/releases/latest)**
