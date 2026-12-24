@@ -3,8 +3,8 @@
 **English** | [Русский](README.ru.md)
 
 Label VTs is a desktop program for designing and printing labels and barcodes. You lay out a label once,
-fill it from a table or a file, and print it on sheets of labels or on a label printer. It runs on Windows
-and Linux, in English and Russian.
+fill it from a table or a file, and print it on sheets of labels or on a label printer. It runs on Windows,
+in English and Russian.
 
 This page is the place to download the program and to report problems.
 
@@ -41,26 +41,22 @@ Ctrl+Z. For example: "Make price tags from prices.xlsx, 58 × 40 mm, with the na
 
 **[Download the latest version](https://github.com/tsvadim/label_vts/releases/latest)**
 
-On the release page, open *Assets* and take the file for your system. `<version>` stands for the version number,
+On the release page, open *Assets* and take one of the two files. `<version>` stands for the version number,
 for example `1.2.3`.
 
-| System | File | How to use it |
+| | File | How to use it |
 |---|---|---|
-| Windows, installer | `LabelVTs-<version>-win64-setup.exe` | Run it. You can install for yourself only, without administrator rights, or for all users. |
-| Windows, portable | `LabelVTs-<version>-win64.zip` | Unpack it to any folder and run `LabelVTs.exe`. |
-| Debian/Ubuntu | `labelvts_<version>-1_amd64.deb` | `sudo apt install ./labelvts_<version>-1_amd64.deb` |
-| Other Linux | `LabelVTs-<version>-linux-x86_64.tar.gz` | Unpack it and run `bin/LabelVTs`. The libraries it needs must be installed, see below. |
+| Installer | `LabelVTs-<version>-win64-setup.exe` | Run it. You can install for yourself only, without administrator rights, or for all users. |
+| Portable version | `LabelVTs-<version>-win64.zip` | Unpack it to any folder and run `LabelVTs.exe`. |
 
-If you are not sure which Windows file to take, take the installer.
+If you are not sure which file to take, take the installer.
+
+There are no Linux packages any more. The last version for Linux is
+[0.9.0](https://github.com/tsvadim/label_vts/releases/tag/v0.9.0); it is not updated.
 
 ## System requirements
 
-- **Windows:** Windows 10 or 11, 64-bit. Everything the program needs is included.
-- **Linux, .deb package:** 64-bit (amd64). The package is built for Ubuntu 26.04, and `apt` installs the libraries
-  it needs. It may not install on releases that have a different version of Qt.
-- **Linux, .tar.gz archive:** 64-bit (x86_64). It is built on Ubuntu 26.04 and may not start on older systems. Qt
-  and zint are not included: install Qt 6.10 (with its SVG, SQLite and image format plugins) and zint 2.15 from
-  your distribution.
+Windows 10 or 11, 64-bit. Everything the program needs is included.
 
 The program works without an internet connection; searching for icons online needs one.
 
@@ -68,7 +64,7 @@ The program works without an internet connection; searching for icons online nee
 
 Open an issue on the [Issues](https://github.com/tsvadim/label_vts/issues) page. Please include:
 
-- the Label VTs version and your operating system;
+- the versions of Label VTs and Windows;
 - what you did, what you expected and what happened instead;
 - the printer model, if the problem is with printing.
 
