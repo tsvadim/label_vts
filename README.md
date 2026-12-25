@@ -12,11 +12,14 @@ This page is the place to download the program and to report problems.
 
 - **Label editor:** formatted text with counters and dates, images, lines and grids on a canvas with rulers,
   zoom, snapping, rotation and undo.
-- **Barcodes:** 27 types, including QR Code, Data Matrix, EAN-13, Code 128 and GS1-128.
+- **Barcodes:** 27 types, including QR Code, Data Matrix, EAN-13, Code 128 and GS1-128, with check digits and
+  bearer bars of your choice.
+- **QR code wizard:** forms for a link, a contact card, a Wi-Fi network, an e-mail, an SMS, a phone call and Russian
+  payment details.
 - **Sheets and rolls:** a library of label sheets (Generic, Avery, HERMA, APLI), your own sheet sizes, and rolls
   for label printers.
-- **Your data:** CSV, Excel (.xlsx), SQLite, the clipboard, or a table kept in the project file. Drag fields
-  onto the label, filter and sort the records, and set how many labels each record gets.
+- **Your data:** CSV, Excel (.xlsx, .xlsm and the old .xls), dBase (.dbf), SQLite, the clipboard, or a table kept in the
+  project file. Drag fields onto the label, filter and sort the records, and set how many labels each record gets.
 - **Pictures:** built-in clipart, more than 2,000 icons that work offline, icon search on the internet, and a
   library for your own pictures.
 - **Printing:** uses the printer driver's own settings (stock, darkness, speed, cutter) and can start from the
@@ -79,7 +82,8 @@ attach one.
 |---|---|---|
 | [Qt 6](https://www.qt.io) | user interface, printing | LGPLv3 |
 | [zint](https://github.com/zint/zint) | barcodes | BSD-3-Clause |
-| [QXlsx](https://github.com/QtExcel/QXlsx) | reading Excel files | MIT |
+| [QXlsx](https://github.com/QtExcel/QXlsx) | reading Excel files (.xlsx) | MIT |
+| [libxls](https://github.com/libxls/libxls) | reading old Excel files (.xls) | BSD-2-Clause |
 | [Lucide](https://lucide.dev) | icons | ISC; some icons come from Feather, MIT |
 
 Icons found online come from [Iconify](https://iconify.design). Each icon set has its own licence, which the
