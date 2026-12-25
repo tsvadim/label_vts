@@ -21,11 +21,13 @@ This page is the place to download the program and to report problems.
 - **Your data:** CSV, Excel (.xlsx, .xlsm and the old .xls), dBase (.dbf), SQLite, the clipboard, or a table kept in the
   project file. Drag fields onto the label, filter and sort the records, and set how many labels each record gets.
 - **Pictures:** built-in clipart, more than 2,000 icons that work offline, icon search on the internet, and a
-  library for your own pictures.
+  library for your own pictures. A label can also take its picture from a web address in your data; nothing is loaded
+  from a server before you agree to it.
 - **Printing:** uses the printer driver's own settings (stock, darkness, speed, cutter) and can start from the
   first free label on a used sheet.
 - **Export** to PDF, PNG, JPG, TIFF and BMP.
-- **Command line:** `--print` and `--export-pdf` for printing and PDF export without opening the window.
+- **Command line:** printing and export without opening the window, also unattended from a script or the Task Scheduler
+  (`--quiet`).
 
 ## AI agents over MCP
 
@@ -61,7 +63,7 @@ There are no Linux packages any more. The last version for Linux is
 
 Windows 10 or 11, 64-bit. Everything the program needs is included.
 
-The program works without an internet connection; searching for icons online needs one.
+The program works without an internet connection; searching for icons online and pictures from web addresses need one.
 
 ## Report a problem
 
