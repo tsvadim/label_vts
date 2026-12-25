@@ -19,7 +19,7 @@ This page is the place to download the program and to report problems.
 - **Sheets and rolls:** a library of label sheets (Generic, Avery, HERMA, APLI), your own sheet sizes, and rolls
   for label printers.
 - **Your data:** CSV, Excel (.xlsx, .xlsm and the old .xls), dBase (.dbf), SQLite, the clipboard, or a table kept in the
-  project file. Drag fields onto the label, filter and sort the records, and set how many labels each record gets.
+  project file. Databases: SQL Server, MySQL/MariaDB, PostgreSQL, Oracle, Microsoft Access and others through ODBC. Drag fields onto the label, filter and sort the records, and set how many labels each record gets.
 - **Pictures:** built-in clipart, more than 2,000 icons that work offline, icon search on the internet, and a
   library for your own pictures. A label can also take its picture from a web address in your data; nothing is loaded
   from a server before you agree to it.
@@ -61,7 +61,8 @@ There are no Linux packages any more. The last version for Linux is
 
 ## System requirements
 
-Windows 10 or 11, 64-bit. Everything the program needs is included.
+Windows 10 or 11, 64-bit. Everything the program needs is included, except the drivers of databases: for SQL Server,
+MySQL/MariaDB, PostgreSQL, Oracle and Access, install the free 64-bit ODBC driver from the maker of the database.
 
 The program works without an internet connection; searching for icons online and pictures from web addresses need one.
 
