@@ -17,11 +17,12 @@ This page is the place to download the program and to report problems.
 - **QR code wizard:** forms for a link, a contact card, a Wi-Fi network, an e-mail, an SMS, a phone call and Russian
   payment details.
 - **Sheets and rolls:** a library of label sheets (Generic, Avery, HERMA, APLI, Buromax, Axent, Optima, UKRMARK), your own
-  sheet sizes, and rolls for label printers.
+  sheet sizes, and rolls for label printers. New sheets can be loaded from the internet without a new version.
 - **Templates:** more than 100 ready-made labels and stickers, among them parcel and goods labels in Ukrainian for sellers in
   Ukraine, and your own templates.
-- **Your data:** CSV, Excel (.xlsx, .xlsm and the old .xls), dBase (.dbf), SQLite, the clipboard, or a table kept in the
-  project file. Databases: SQL Server, MySQL/MariaDB, PostgreSQL, Oracle, Microsoft Access and others through ODBC. Drag fields onto the label, filter and sort the records, and set how many labels each record gets.
+- **Your data:** CSV, Excel (.xlsx, .xlsm and the old .xls), XML, JSON, Google Sheets by link, dBase (.dbf), SQLite, the
+  clipboard, or a table kept in the project file. Databases: SQL Server, MySQL/MariaDB, PostgreSQL, Oracle, Microsoft Access and others through ODBC. Drag fields onto the label, filter and sort the records or
+  select them with an SQL query, and set how many labels each record gets.
 - **Pictures:** built-in clipart, more than 2,000 icons that work offline, icon search on the internet, and a
   library for your own pictures. A label can also take its picture from a web address in your data; nothing is loaded
   from a server before you agree to it.
