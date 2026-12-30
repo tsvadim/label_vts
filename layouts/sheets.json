@@ -1,0 +1,1341 @@
+{
+ "brands": [
+  {
+   "brand": "UKRMARK",
+   "layouts": [
+    {
+     "model": "A4-02",
+     "description": "Labels 200 x 140 mm, 2 per sheet, A4",
+     "columns": 1,
+     "rows": 2,
+     "hSpace": 0.0,
+     "vSpace": 7.0,
+     "marginLeft": 5.0,
+     "marginTop": 5.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      200.0,
+      140.0
+     ],
+     "source": "UKRMARK: label size and labels per sheet from the brand's own shop ukrmark.com; grid centred on the sheet (computed), which agrees within 1 mm with the maker's drawing of the sheet. Print one sheet to check it.",
+     "otherCodes": [
+      "A4-02-W2-100",
+      "A4-02-W2-50"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "A4-12",
+     "description": "Labels 86.4 x 42.3 mm, 12 per sheet, A4",
+     "columns": 2,
+     "rows": 6,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 18.6,
+     "marginTop": 21.6,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      86.4,
+      42.3
+     ],
+     "source": "UKRMARK: label size and labels per sheet from the brand's own shop ukrmark.com; grid centred on the sheet (computed), which agrees within 1 mm with the maker's drawing of the sheet. Print one sheet to check it.",
+     "otherCodes": [
+      "A4-12-W1-100",
+      "A4-12-W1-50"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "A4-15",
+     "description": "Labels 70 x 51 mm, 15 per sheet, A4",
+     "columns": 3,
+     "rows": 5,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 21.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      70.0,
+      51.0
+     ],
+     "source": "UKRMARK: label size and labels per sheet from the brand's own shop ukrmark.com; grid centred on the sheet (computed), which agrees within 1 mm with the maker's drawing of the sheet. Print one sheet to check it.",
+     "otherCodes": [
+      "A4-15-W1-100",
+      "A4-15-W1-50"
+     ],
+     "paper": "A4"
+    }
+   ]
+  },
+  {
+   "brand": "Swift",
+   "layouts": [
+    {
+     "model": "00021",
+     "description": "Labels 70 x 37.1 mm, 24 per sheet, A4",
+     "columns": 3,
+     "rows": 8,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.1,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      70.0,
+      37.1
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "otherCodes": [
+      "00773",
+      "01745",
+      "00152"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00024",
+     "description": "Labels 105 x 74.25 mm, 8 per sheet, A4",
+     "columns": 2,
+     "rows": 4,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      105.0,
+      74.25
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "otherCodes": [
+      "00759",
+      "01746",
+      "01749",
+      "01894"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00032",
+     "description": "Labels 105 x 148.5 mm, 4 per sheet, A4",
+     "columns": 2,
+     "rows": 2,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      105.0,
+      148.5
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "otherCodes": [
+      "00786",
+      "00374",
+      "01074",
+      "00368",
+      "01075",
+      "01892"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00034",
+     "description": "Labels 52.5 x 29.7 mm, 40 per sheet, A4",
+     "columns": 4,
+     "rows": 10,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      52.5,
+      29.7
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "otherCodes": [
+      "00782"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00043",
+     "description": "Labels 210 x 148.5 mm, 2 per sheet, A4",
+     "columns": 1,
+     "rows": 2,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      210.0,
+      148.5
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "otherCodes": [
+      "01308"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00046",
+     "description": "Labels 52.5 x 21.2 mm, 56 per sheet, A4",
+     "columns": 4,
+     "rows": 14,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.1,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      52.5,
+      21.2
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "otherCodes": [
+      "01641"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00053",
+     "description": "Labels 105 x 37.1 mm, 16 per sheet, A4",
+     "columns": 2,
+     "rows": 8,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.1,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      105.0,
+      37.1
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "otherCodes": [
+      "01280"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00054",
+     "description": "Labels 70 x 42.4 mm, 21 per sheet, A4",
+     "columns": 3,
+     "rows": 7,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.1,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      70.0,
+      42.4
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "otherCodes": [
+      "01111"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00055",
+     "description": "Labels 105 x 42.4 mm, 14 per sheet, A4",
+     "columns": 2,
+     "rows": 7,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.1,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      105.0,
+      42.4
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "otherCodes": [
+      "00765"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00064",
+     "description": "Labels full sheet 210 x 297 mm, 1 per sheet, A4",
+     "columns": 1,
+     "rows": 1,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      210.0,
+      297.0
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "otherCodes": [
+      "00886",
+      "00049",
+      "00052",
+      "00051",
+      "01897"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00076",
+     "description": "Labels 70 x 74.25 mm, 12 per sheet, A4",
+     "columns": 3,
+     "rows": 4,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      70.0,
+      74.25
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "otherCodes": [
+      "01112"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00106",
+     "description": "Labels 52.5 x 42.4 mm, 28 per sheet, A4",
+     "columns": 4,
+     "rows": 7,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.1,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      52.5,
+      42.4
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00130",
+     "description": "Labels 70 x 29.7 mm, 30 per sheet, A4",
+     "columns": 3,
+     "rows": 10,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      70.0,
+      29.7
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "otherCodes": [
+      "00772"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00423",
+     "description": "Labels 105 x 49.5 mm, 12 per sheet, A4",
+     "columns": 2,
+     "rows": 6,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      105.0,
+      49.5
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00507",
+     "description": "Labels 105 x 59.4 mm, 10 per sheet, A4",
+     "columns": 2,
+     "rows": 5,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      105.0,
+      59.4
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00539",
+     "description": "Labels 70 x 148.4 mm, 6 per sheet, A4",
+     "columns": 3,
+     "rows": 2,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.1,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      70.0,
+      148.4
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua; edge-to-edge columns, rows centred without gaps (computed, margins not published by the brand).",
+     "otherCodes": [
+      "01302"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00561",
+     "description": "Labels 52.5 x 49.5 mm, 24 per sheet, A4",
+     "columns": 4,
+     "rows": 6,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      52.5,
+      49.5
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00571",
+     "description": "Labels 210 x 74.2 mm, 4 per sheet, A4",
+     "columns": 1,
+     "rows": 4,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.1,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      210.0,
+      74.2
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00582",
+     "description": "Labels 52.5 x 74.25 mm, 16 per sheet, A4",
+     "columns": 4,
+     "rows": 4,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      52.5,
+      74.25
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00605",
+     "description": "Labels 70 x 59.4 mm, 15 per sheet, A4",
+     "columns": 3,
+     "rows": 5,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      70.0,
+      59.4
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "otherCodes": [
+      "01362"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00625",
+     "description": "Labels 52.5 x 297 mm, 4 per sheet, A4",
+     "columns": 4,
+     "rows": 1,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      52.5,
+      297.0
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00692",
+     "description": "Labels 42 x 49.5 mm, 30 per sheet, A4",
+     "columns": 5,
+     "rows": 6,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      42.0,
+      49.5
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00700",
+     "description": "Labels 52.5 x 148.5 mm, 8 per sheet, A4",
+     "columns": 4,
+     "rows": 2,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      52.5,
+      148.5
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00713",
+     "description": "Labels 105 x 297 mm, 2 per sheet, A4",
+     "columns": 2,
+     "rows": 1,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      105.0,
+      297.0
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00714",
+     "description": "Labels 210 x 42.4 mm, 7 per sheet, A4",
+     "columns": 1,
+     "rows": 7,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.1,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      210.0,
+      42.4
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "otherCodes": [
+      "01792"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00727",
+     "description": "Labels 105 x 21.2 mm, 28 per sheet, A4",
+     "columns": 2,
+     "rows": 14,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.1,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      105.0,
+      21.2
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00733",
+     "description": "Labels 42 x 21.2 mm, 70 per sheet, A4",
+     "columns": 5,
+     "rows": 14,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.1,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      42.0,
+      21.2
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00739",
+     "description": "Labels 210 x 49.5 mm, 6 per sheet, A4",
+     "columns": 1,
+     "rows": 6,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      210.0,
+      49.5
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00784",
+     "description": "Labels 210 x 37.1 mm, 8 per sheet, A4",
+     "columns": 1,
+     "rows": 8,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.1,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      210.0,
+      37.1
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua; edge-to-edge columns, rows centred without gaps (computed, margins not published by the brand).",
+     "paper": "A4"
+    },
+    {
+     "model": "00792",
+     "description": "Labels 70 x 49.5 mm, 18 per sheet, A4",
+     "columns": 3,
+     "rows": 6,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      70.0,
+      49.5
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "otherCodes": [
+      "01366"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00809",
+     "description": "Labels 210 x 21.2 mm, 14 per sheet, A4",
+     "columns": 1,
+     "rows": 14,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.1,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      210.0,
+      21.2
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00817",
+     "description": "Labels 42 x 37.1 mm, 40 per sheet, A4",
+     "columns": 5,
+     "rows": 8,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.1,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      42.0,
+      37.1
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00867",
+     "description": "Labels 70 x 21.2 mm, 42 per sheet, A4",
+     "columns": 3,
+     "rows": 14,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.1,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      70.0,
+      21.2
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00868",
+     "description": "Labels 70 x 297 mm, 3 per sheet, A4",
+     "columns": 3,
+     "rows": 1,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      70.0,
+      297.0
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00869",
+     "description": "Labels 210 x 59.4 mm, 5 per sheet, A4",
+     "columns": 1,
+     "rows": 5,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      210.0,
+      59.4
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00870",
+     "description": "Labels 42 x 297 mm, 5 per sheet, A4",
+     "columns": 5,
+     "rows": 1,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      42.0,
+      297.0
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00872",
+     "description": "Labels 210 x 29.7 mm, 10 per sheet, A4",
+     "columns": 1,
+     "rows": 10,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      210.0,
+      29.7
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00874",
+     "description": "Labels 105 x 29.7 mm, 20 per sheet, A4",
+     "columns": 2,
+     "rows": 10,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      105.0,
+      29.7
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00875",
+     "description": "Labels 52.5 x 59.4 mm, 20 per sheet, A4",
+     "columns": 4,
+     "rows": 5,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      52.5,
+      59.4
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00876",
+     "description": "Labels 42 x 59.4 mm, 25 per sheet, A4",
+     "columns": 5,
+     "rows": 5,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      42.0,
+      59.4
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00877",
+     "description": "Labels 105 x 16.5 mm, 36 per sheet, A4",
+     "columns": 2,
+     "rows": 18,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      105.0,
+      16.5
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "01162",
+     "description": "Labels 21 x 16.5 mm, 180 per sheet, A4",
+     "columns": 10,
+     "rows": 18,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      21.0,
+      16.5
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua; edge-to-edge columns, rows centred without gaps (computed, margins not published by the brand).",
+     "paper": "A4"
+    },
+    {
+     "model": "01336",
+     "description": "Labels 105 x 33 mm, 18 per sheet, A4",
+     "columns": 2,
+     "rows": 9,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      105.0,
+      33.0
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "01586",
+     "description": "Labels 105 x 99 mm, 6 per sheet, A4",
+     "columns": 2,
+     "rows": 3,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      105.0,
+      99.0
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "otherCodes": [
+      "01576"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "01762",
+     "description": "Labels 210 x 99 mm, 3 per sheet, A4",
+     "columns": 1,
+     "rows": 3,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      210.0,
+      99.0
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "01774",
+     "description": "Labels 70 x 99 mm, 9 per sheet, A4",
+     "columns": 3,
+     "rows": 3,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      70.0,
+      99.0
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "01775",
+     "description": "Labels 42 x 148.5 mm, 10 per sheet, A4",
+     "columns": 5,
+     "rows": 2,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      42.0,
+      148.5
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "01776",
+     "description": "Labels 52.5 x 99 mm, 12 per sheet, A4",
+     "columns": 4,
+     "rows": 3,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      52.5,
+      99.0
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "01777",
+     "description": "Labels 42 x 74.2 mm, 20 per sheet, A4",
+     "columns": 5,
+     "rows": 4,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.1,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      42.0,
+      74.2
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "01779",
+     "description": "Labels 52.5 x 16.5 mm, 72 per sheet, A4",
+     "columns": 4,
+     "rows": 18,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      52.5,
+      16.5
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "01780",
+     "description": "Labels 42 x 16.5 mm, 90 per sheet, A4",
+     "columns": 5,
+     "rows": 18,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      42.0,
+      16.5
+     ],
+     "source": "Swift: label size and labels per sheet from product listings of the shop epicentrk.ua, confirmed by the maker's PDF templates on swift-labels.com.ua; edge-to-edge columns, rows centred without gaps (computed).",
+     "paper": "A4"
+    },
+    {
+     "model": "00687",
+     "description": "Round labels, diameter 42 mm, 24 per sheet, A4",
+     "columns": 4,
+     "rows": 6,
+     "hSpace": 4.0,
+     "vSpace": 4.0,
+     "marginLeft": 15.0,
+     "marginTop": 12.3,
+     "labelShape": "Ellipse",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      42.0,
+      42.0
+     ],
+     "source": "Swift: position and size of the labels from the maker's PDF template of the whole A4 sheet on swift-labels.com.ua. One row gap of the drawing is 4.45 mm, so the last row may be up to 0.5 mm lower.",
+     "otherCodes": [
+      "01320"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "00785",
+     "description": "Labels 21 x 16.5 mm, 180 per sheet, A4",
+     "columns": 10,
+     "rows": 18,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 0.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      21.0,
+      16.5
+     ],
+     "source": "Swift: position and size of the labels from the maker's PDF template of the whole A4 sheet on swift-labels.com.ua. Shops round the height to 16 mm; the template has 16.5 mm and fills the sheet.",
+     "paper": "A4"
+    },
+    {
+     "model": "01344",
+     "description": "Labels 60.4 x 26.4 mm, 30 per sheet, A4",
+     "columns": 3,
+     "rows": 10,
+     "hSpace": 2.0,
+     "vSpace": 2.0,
+     "marginLeft": 12.4,
+     "marginTop": 7.5,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      60.4,
+      26.4
+     ],
+     "source": "Swift: position and size of the labels from the maker's PDF template of the whole A4 sheet on swift-labels.com.ua.",
+     "paper": "A4"
+    },
+    {
+     "model": "01778",
+     "description": "Labels 70 x 36 mm, 24 per sheet, A4",
+     "columns": 3,
+     "rows": 8,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 4.5,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      70.0,
+      36.0
+     ],
+     "source": "Swift: position and size of the labels from the maker's PDF template of the whole A4 sheet on swift-labels.com.ua.",
+     "paper": "A4"
+    },
+    {
+     "model": "01800",
+     "description": "Labels 70 x 10 mm, 84 per sheet, A4",
+     "columns": 3,
+     "rows": 28,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 0.0,
+     "marginTop": 8.5,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      70.0,
+      10.0
+     ],
+     "source": "Swift: position and size of the labels from the maker's PDF template of the whole A4 sheet on swift-labels.com.ua.",
+     "paper": "A4"
+    },
+    {
+     "model": "01801",
+     "description": "Labels 28 x 15 mm, 133 per sheet, A4",
+     "columns": 7,
+     "rows": 19,
+     "hSpace": 0.0,
+     "vSpace": 0.0,
+     "marginLeft": 7.0,
+     "marginTop": 6.0,
+     "labelShape": "Rectangle",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      28.0,
+      15.0
+     ],
+     "source": "Swift: position and size of the labels from the maker's PDF template of the whole A4 sheet on swift-labels.com.ua.",
+     "paper": "A4"
+    },
+    {
+     "model": "01815",
+     "description": "Round labels, diameter 50 mm, 15 per sheet, A4",
+     "columns": 3,
+     "rows": 5,
+     "hSpace": 4.0,
+     "vSpace": 4.0,
+     "marginLeft": 26.0,
+     "marginTop": 16.1,
+     "labelShape": "Ellipse",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      50.0,
+      50.0
+     ],
+     "source": "Swift: position and size of the labels from the maker's PDF template of the whole A4 sheet on swift-labels.com.ua. The page of the template is 0.3 mm shorter than A4: the vertical position is good to about 0.8 mm.",
+     "otherCodes": [
+      "01816"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "01830",
+     "description": "Round labels, diameter 19 mm, 117 per sheet, A4",
+     "columns": 9,
+     "rows": 13,
+     "hSpace": 2.0,
+     "vSpace": 2.0,
+     "marginLeft": 11.7,
+     "marginTop": 13.0,
+     "labelShape": "Ellipse",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      19.0,
+      19.0
+     ],
+     "source": "Swift: position and size of the labels from the maker's PDF template of the whole A4 sheet on swift-labels.com.ua.",
+     "otherCodes": [
+      "01895"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "01872",
+     "description": "Round labels, diameter 60 mm, 12 per sheet, A4",
+     "columns": 3,
+     "rows": 4,
+     "hSpace": 7.0,
+     "vSpace": 7.0,
+     "marginLeft": 8.0,
+     "marginTop": 18.0,
+     "labelShape": "Ellipse",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      60.0,
+      60.0
+     ],
+     "source": "Swift: position and size of the labels from the maker's PDF template of the whole A4 sheet on swift-labels.com.ua.",
+     "otherCodes": [
+      "01896"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "02267",
+     "description": "Round labels, diameter 30 mm, 48 per sheet, A4",
+     "columns": 6,
+     "rows": 8,
+     "hSpace": 3.0,
+     "vSpace": 4.0,
+     "marginLeft": 7.5,
+     "marginTop": 14.5,
+     "labelShape": "Ellipse",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      30.0,
+      30.0
+     ],
+     "source": "Swift: position and size of the labels from the maker's PDF template of the whole A4 sheet on swift-labels.com.ua.",
+     "otherCodes": [
+      "02272"
+     ],
+     "paper": "A4"
+    },
+    {
+     "model": "02268",
+     "description": "Round labels, diameter 10 mm, 315 per sheet, A4",
+     "columns": 15,
+     "rows": 21,
+     "hSpace": 2.5,
+     "vSpace": 2.5,
+     "marginLeft": 12.5,
+     "marginTop": 18.5,
+     "labelShape": "Ellipse",
+     "roundness": 0.0,
+     "tolerance": 0.0,
+     "labelSize": [
+      10.0,
+      10.0
+     ],
+     "source": "Swift: position and size of the labels from the maker's PDF template of the whole A4 sheet on swift-labels.com.ua.",
+     "paper": "A4"
+    }
+   ]
+  }
+ ]
+}
