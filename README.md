@@ -4,7 +4,7 @@
 
 Label VTs is a desktop program for designing and printing labels and barcodes. You lay out a label once,
 fill it from a table or a file, and print it on sheets of labels or on a label printer. It runs on Windows,
-in English and Russian.
+in English, Russian and Ukrainian.
 
 This page is the place to download the program and to report problems.
 
@@ -14,9 +14,9 @@ This page is the place to download the program and to report problems.
   with rulers, zoom, snapping, rotation and undo. A pipette takes colours from anywhere on the screen.
 - **Barcodes:** 28 types, including QR Code, Micro QR, Data Matrix, EAN-13, Code 128 and GS1-128, with check digits and
   bearer bars of your choice.
-- **QR code wizard:** forms for a link, a contact card, a Wi-Fi network, an e-mail, an SMS, a phone call and Russian
-  payment details.
-- **Sheets and rolls:** a library of label sheets (Generic, Avery, HERMA, APLI, Buromax, Axent, Optima, UKRMARK), your own
+- **QR code wizard:** forms for a link, a contact card, a Wi-Fi network, an e-mail, an SMS, a phone call, a payment in
+  Ukraine (QR code of the National Bank) and Russian payment details.
+- **Sheets and rolls:** a library of label sheets (Generic, Avery, HERMA, APLI, Buromax, Axent, Optima, Swift, UKRMARK), your own
   sheet sizes, and rolls for label printers. New sheets can be loaded from the internet without a new version.
 - **Templates:** more than 100 ready-made labels and stickers, among them parcel and goods labels in Ukrainian for sellers in
   Ukraine, and your own templates.
