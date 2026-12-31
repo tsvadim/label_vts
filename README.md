@@ -11,7 +11,7 @@ This page is the place to download the program and to report problems.
 ## Features
 
 - **Label editor:** formatted text with counters, random numbers for coupons and lotteries, dates and masks for phone and article numbers, images, single to triple lines and grids on a canvas
-  with rulers, zoom, snapping, rotation and undo. A pipette takes colours from anywhere on the screen.
+  with rulers, zoom, snapping, rotation and undo. While you resize a barcode, you see its real size in millimetres. A pipette takes colours from anywhere on the screen.
 - **Barcodes:** 28 types, including QR Code, Micro QR, Data Matrix, EAN-13, Code 128 and GS1-128, with check digits and
   bearer bars of your choice.
 - **QR code wizard:** forms for a link, a contact card, a Wi-Fi network, an e-mail, an SMS, a phone call, a payment in
@@ -20,7 +20,7 @@ This page is the place to download the program and to report problems.
   sheet sizes, which you can pass on as a file, and rolls for label printers. New sheets can be loaded from the internet without a new version.
 - **Templates:** more than 100 ready-made labels and stickers, among them parcel and goods labels in Ukrainian for sellers in
   Ukraine, and your own templates.
-- **Your data:** CSV, Excel (.xlsx, .xlsm and the old .xls), XML, JSON, Google Sheets by link, dBase (.dbf), SQLite, the
+- **Your data:** CSV, Excel (.xlsx, .xlsm, .xlsb and the old .xls; new formats also with a password), XML, JSON, Google Sheets by link, dBase (.dbf), SQLite, the
   clipboard, or a table kept in the project file, with fields that number the records by themselves and fields with a
   drop-down list. Databases: SQL Server, MySQL/MariaDB, PostgreSQL, Oracle, Microsoft Access and others through ODBC. Drag fields onto the label, filter and sort the records or
   select them with an SQL query, and set how many labels each record gets
@@ -32,7 +32,7 @@ This page is the place to download the program and to report problems.
   first free label on a used sheet. Before printing, the program says if Windows reports the printer as offline, paused or
   out of paper.
 - **Password:** a project file can be encrypted with a password (AES-256).
-- **Export** to PDF, PNG, JPG, TIFF and BMP.
+- **Export** to PDF, PNG, JPG, TIFF and BMP. For printing companies, a PDF can hold every page as one picture.
 - **Command line:** printing and export without opening the window, also unattended from a script or the Task Scheduler
   (`--quiet`).
 
