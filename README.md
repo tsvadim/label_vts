@@ -10,9 +10,9 @@ This page is the place to download the program and to report problems.
 
 ## Features
 
-- **Label editor:** formatted text with counters, dates and masks for phone and article numbers, images, lines and grids on a canvas with rulers,
-  zoom, snapping, rotation and undo.
-- **Barcodes:** 27 types, including QR Code, Data Matrix, EAN-13, Code 128 and GS1-128, with check digits and
+- **Label editor:** formatted text with counters, dates and masks for phone and article numbers, images, single to triple lines and grids on a canvas
+  with rulers, zoom, snapping, rotation and undo. A pipette takes colours from anywhere on the screen.
+- **Barcodes:** 28 types, including QR Code, Micro QR, Data Matrix, EAN-13, Code 128 and GS1-128, with check digits and
   bearer bars of your choice.
 - **QR code wizard:** forms for a link, a contact card, a Wi-Fi network, an e-mail, an SMS, a phone call and Russian
   payment details.
@@ -28,6 +28,7 @@ This page is the place to download the program and to report problems.
   from a server before you agree to it.
 - **Printing:** uses the printer driver's own settings (stock, darkness, speed, cutter) and can start from the
   first free label on a used sheet.
+- **Password:** a project file can be encrypted with a password (AES-256).
 - **Export** to PDF, PNG, JPG, TIFF and BMP.
 - **Command line:** printing and export without opening the window, also unattended from a script or the Task Scheduler
   (`--quiet`).
