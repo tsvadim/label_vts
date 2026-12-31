@@ -41,11 +41,15 @@ This page is the place to download the program and to report problems.
 Label VTs has no AI of its own. An external AI agent that supports MCP (Claude Desktop, Claude Code, Cursor and
 others) can connect to the running program and work in the open window. You see every change and can undo it with
 Ctrl+Z. For example: "Make price tags from prices.xlsx, 58 × 40 mm, with the name, the price and an EAN-13 barcode."
+The agent can also type a table into the project itself, print a part of the labels, make QR codes for Wi-Fi, contacts and
+payments, and see what you have selected ("make this bigger").
 
 - **To turn it on:** open *File ▸ MCP connection...* and paste the text from that window into the settings of your
   agent. The connection is off at first.
 - **Files:** the agent sees the open document. It opens and saves files only in the folders you allow, at first
   `Label VTs` in your documents.
+- **Your own library:** the agent uses your templates and pictures, and changes them and your sheet sizes, only if you allow
+  it; this is off at first. What it deletes or replaces there goes to the Recycle Bin.
 - **Printing** is a separate permission, also off at first.
 - **Privacy:** what the agent reads goes to the AI service you use.
 
