@@ -10,24 +10,27 @@ This page is the place to download the program and to report problems.
 
 ## Features
 
-- **Label editor:** formatted text with counters, dates and masks for phone and article numbers, images, single to triple lines and grids on a canvas
+- **Label editor:** formatted text with counters, random numbers for coupons and lotteries, dates and masks for phone and article numbers, images, single to triple lines and grids on a canvas
   with rulers, zoom, snapping, rotation and undo. A pipette takes colours from anywhere on the screen.
 - **Barcodes:** 28 types, including QR Code, Micro QR, Data Matrix, EAN-13, Code 128 and GS1-128, with check digits and
   bearer bars of your choice.
 - **QR code wizard:** forms for a link, a contact card, a Wi-Fi network, an e-mail, an SMS, a phone call, a payment in
   Ukraine (QR code of the National Bank) and Russian payment details.
 - **Sheets and rolls:** a library of label sheets (Generic, Avery, HERMA, APLI, Buromax, Axent, Optima, Swift, UKRMARK), your own
-  sheet sizes, and rolls for label printers. New sheets can be loaded from the internet without a new version.
+  sheet sizes, which you can pass on as a file, and rolls for label printers. New sheets can be loaded from the internet without a new version.
 - **Templates:** more than 100 ready-made labels and stickers, among them parcel and goods labels in Ukrainian for sellers in
   Ukraine, and your own templates.
 - **Your data:** CSV, Excel (.xlsx, .xlsm and the old .xls), XML, JSON, Google Sheets by link, dBase (.dbf), SQLite, the
-  clipboard, or a table kept in the project file. Databases: SQL Server, MySQL/MariaDB, PostgreSQL, Oracle, Microsoft Access and others through ODBC. Drag fields onto the label, filter and sort the records or
-  select them with an SQL query, and set how many labels each record gets.
+  clipboard, or a table kept in the project file, with fields that number the records by themselves and fields with a
+  drop-down list. Databases: SQL Server, MySQL/MariaDB, PostgreSQL, Oracle, Microsoft Access and others through ODBC. Drag fields onto the label, filter and sort the records or
+  select them with an SQL query, and set how many labels each record gets
+  and which text is printed for an empty value.
 - **Pictures:** built-in clipart, more than 2,000 icons that work offline, icon search on the internet, and a
   library for your own pictures. A label can also take its picture from a web address in your data; nothing is loaded
   from a server before you agree to it.
 - **Printing:** uses the printer driver's own settings (stock, darkness, speed, cutter) and can start from the
-  first free label on a used sheet.
+  first free label on a used sheet. Before printing, the program says if Windows reports the printer as offline, paused or
+  out of paper.
 - **Password:** a project file can be encrypted with a password (AES-256).
 - **Export** to PDF, PNG, JPG, TIFF and BMP.
 - **Command line:** printing and export without opening the window, also unattended from a script or the Task Scheduler
